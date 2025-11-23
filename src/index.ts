@@ -1,15 +1,32 @@
 console.log('Hi user');
 
-let input = document.getElementById('userNumber');
-console.log(input);
+let button = document.getElementById('btn') as HTMLButtonElement;
+// console.log(button);
 
-let button = document.getElementById('btn');
-console.log(button);
+let input = document.getElementById('userNumber') as HTMLInputElement;
+// console.log(input);
 
-let number = input.value ;
+button.addEventListener('click',()=> {
+    let UserNumber : number = Number(input.value) ;
+    //  console.log(UserNumber);
 
-button.addEventListener(onclick , check());
-function check(){
-    console.log('hi');
-    
-}
+    let checking = UserNumber % 2 ;
+
+    if(UserNumber){
+        if(checking == 0){
+        console.log(UserNumber);
+        console.log('Even number');
+        alert('Even number');
+    }
+        else{
+        console.log(UserNumber);
+        console.log('Odd number');
+        alert('Odd number');
+    }
+    }
+    else{
+        console.log('Enter a number');
+        alert('Enter a number');
+    };
+})
+
